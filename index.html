@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div><p class="eyebrow">LEARNING PROJECT · 01</p><h1>TaskFlow</h1><p class="sub">A simple task management dashboard</p></div>
+      <div class="badge">Built with HTML · CSS · JavaScript</div>
+    </header>
+    <section class="stats">
+      <article class="stat"><span>Total tasks</span><strong id="total">0</strong></article>
+      <article class="stat"><span>Pending</span><strong id="pending">0</strong></article>
+      <article class="stat"><span>In progress</span><strong id="progress">0</strong></article>
+      <article class="stat"><span>Completed</span><strong id="completed">0</strong></article>
+    </section>
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="taskForm">
+        <input id="taskTitle" type="text" placeholder="Task title (e.g., Learn JavaScript basics)" required />
+        <select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select>
+        <button type="submit">+ Add task</button>
+      </form>
+    </section>
+    <section class="panel">
+      <div class="list-head"><h2>My tasks</h2><input id="search" type="search" placeholder="Search tasks…" /></div>
+      <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Pending">Pending</button><button class="filter" data-filter="In Progress">In Progress</button><button class="filter" data-filter="Completed">Completed</button></div>
+      <div id="taskList" class="task-list"></div>
+      <p id="empty" class="empty">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer>Learning project by JeyaShri · Data is saved in this browser using Local Storage.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
